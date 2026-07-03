@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Chartered Accountants | Tax & Financial Advisory</title>
+    <meta name="description" content="Professional solutions for taxation, GST, auditing, accounting, and financial consulting.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <div class="scroll-progress"></div>
+
+    <!-- Navigation -->
+    <header class="header-nav">
+        <a href="index.html" class="logo font-heading">
+            Elite<span>CA</span> Group
+        </a>
+        
+        <div class="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+        <nav class="nav-links">
+            <a href="index.html" class="active">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="faq.html">FAQ</a>
+            <a href="contact.html">Contact</a>
+            <button id="theme-toggle" class="btn-outline" style="border:none; cursor:pointer;"><i class="fa-solid fa-moon"></i></button>
+            <a href="#consultation" class="btn-premium">Book Consultation</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-viewport">
+        <div class="hero-content reveal-element">
+            <h1>Trusted Chartered Accountant & Financial Advisory Services</h1>
+            <p>We provide professional solutions for taxation, GST, auditing, accounting, company registration, and financial consulting tailored to secure your growth.</p>
+            <div class="hero-actions">
+                <a href="#consultation" class="btn-premium">Book Consultation <i class="fa-solid fa-arrow-right"></i></a>
+                <a href="services.html" class="btn-premium btn-outline">Explore Services</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Overview -->
+    <section class="section-padding bg-light">
+        <div class="section-header reveal-element">
+            <h2>Our Premium Services</h2>
+            <p>Comprehensive financial and compliance solutions for businesses and individuals.</p>
+        </div>
+        
+        <div class="grid-container">
+            <!-- Service Card 1 -->
+            <div class="premium-card reveal-element stagger-delay-1">
+                <div class="card-icon"><i class="fa-solid fa-file-invoice-dollar"></i></div>
+                <h3 class="font-heading">Income Tax & ITR</h3>
+                <p>Strategic tax planning and seamless ITR filing for individuals, HUFs, and corporations to ensure maximum compliance and savings.</p>
+            </div>
+            
+            <!-- Service Card 2 -->
+            <div class="premium-card reveal-element stagger-delay-2">
+                <div class="card-icon"><i class="fa-solid fa-building-columns"></i></div>
+                <h3 class="font-heading">Audit & Assurance</h3>
+                <p>Statutory, internal, and tax audits conducted with rigorous precision to maintain transparency and regulatory adherence.</p>
+            </div>
+            
+            <!-- Service Card 3 -->
+            <div class="premium-card reveal-element stagger-delay-3">
+                <div class="card-icon"><i class="fa-solid fa-chart-pie"></i></div>
+                <h3 class="font-heading">GST Compliance</h3>
+                <p>End-to-end GST registration, return filing, and advisory services to keep your business operations running smoothly.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="section-padding" style="background-color: var(--primary); color: white;">
+        <div class="grid-container" style="text-align: center;">
+            <div class="reveal-element">
+                <h2 class="counter-value font-heading" data-target="15" style="font-size: 3rem; color: var(--accent);">0</h2>
+                <p>Years of Excellence</p>
+            </div>
+            <div class="reveal-element stagger-delay-1">
+                <h2 class="counter-value font-heading" data-target="2500" style="font-size: 3rem; color: var(--accent);">0</h2>
+                <p>Clients Served</p>
+            </div>
+            <div class="reveal-element stagger-delay-2">
+                <h2 class="counter-value font-heading" data-target="10000" style="font-size: 3rem; color: var(--accent);">0</h2>
+                <p>Returns Filed</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Consultation Form Section -->
+    <section id="consultation" class="section-padding">
+        <div class="section-header reveal-element">
+            <h2>Request a Consultation</h2>
+            <p>Secure your financial future with expert guidance. Your data is strictly confidential.</p>
+        </div>
+        
+        <form id="consultation-form" class="reveal-element" style="max-width: 600px; margin: 0 auto; display: flex; flex-direction: column; gap: 20px;">
+            <div style="display: flex; flex-direction: column;">
+                <label for="name" style="margin-bottom: 8px; font-weight: 500;">Full Name</label>
+                <input type="text" id="name" style="padding: 12px; border: 1px solid #cbd5e1; border-radius: var(--border-radius); font-family: inherit;">
+            </div>
+            
+            <div style="display: flex; gap: 20px;">
+                <div style="display: flex; flex-direction: column; flex: 1;">
+                    <label for="email" style="margin-bottom: 8px; font-weight: 500;">Email Address</label>
+                    <input type="email" id="email" style="padding: 12px; border: 1px solid #cbd5e1; border-radius: var(--border-radius); font-family: inherit;">
+                </div>
+                <div style="display: flex; flex-direction: column; flex: 1;">
+                    <label for="mobile" style="margin-bottom: 8px; font-weight: 500;">Mobile Number</label>
+                    <input type="tel" id="mobile" style="padding: 12px; border: 1px solid #cbd5e1; border-radius: var(--border-radius); font-family: inherit;">
+                </div>
+            </div>
+            
+            <div style="display: flex; flex-direction: column;">
+                <label for="service" style="margin-bottom: 8px; font-weight: 500;">Service Required</label>
+                <select id="service" style="padding: 12px; border: 1px solid #cbd5e1; border-radius: var(--border-radius); font-family: inherit;">
+                    <option value="tax">Income Tax / ITR</option>
+                    <option value="gst">GST Services</option>
+                    <option value="audit">Audit & Assurance</option>
+                    <option value="company">Company Registration</option>
+                    <option value="other">Other Consulting</option>
+                </select>
+            </div>
+            
+            <button type="submit" class="btn-premium" style="width: 100%; margin-top: 10px;">Submit Request securely</button>
+        </form>
+    </section>
+
+    <!-- Floating Utilities -->
+    <div class="utility-trays">
+        <a href="https://wa.me/1234567890" target="_blank" class="btn-float float-whatsapp"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="#" class="btn-float float-top"><i class="fa-solid fa-arrow-up"></i></a>
+    </div>
+
+    <!-- Footer -->
+    <footer style="background-color: var(--primary); color: white; padding: 60px 8% 20px;">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 40px; margin-bottom: 40px;">
+            <div>
+                <a href="#" class="logo font-heading" style="color: white; margin-bottom: 20px; display: inline-block;">Elite<span style="color: var(--accent);">CA</span> Group</a>
+                <p style="color: #cbd5e1;">Your trusted partner in navigating complex financial landscapes with integrity and precision.</p>
+            </div>
+            <div>
+                <h4 style="color: white; margin-bottom: 20px;">Contact Us</h4>
+                <p style="color: #cbd5e1; margin-bottom: 10px;"><i class="fa-solid fa-location-dot" style="color: var(--accent); margin-right: 10px;"></i> 123 Financial District, Business Avenue</p>
+                <p style="color: #cbd5e1; margin-bottom: 10px;"><i class="fa-solid fa-phone" style="color: var(--accent); margin-right: 10px;"></i> +1 234 567 8900</p>
+                <p style="color: #cbd5e1;"><i class="fa-solid fa-envelope" style="color: var(--accent); margin-right: 10px;"></i> contact@eliteca.com</p>
+            </div>
+        </div>
+        <div style="border-top: 1px solid rgba(255,255,255,0.1); padding-top: 20px; text-align: center; color: #94a3b8; font-size: 0.9rem;">
+            &copy; 2026 Elite CA Group. All rights reserved.
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/animation.js"></script>
+    <script src="js/validation.js"></script>
+</body>
+</html>
